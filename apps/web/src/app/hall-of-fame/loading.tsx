@@ -2,17 +2,17 @@ import { PageHeading } from "@/components/core/typography";
 import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 
-const memberNames = ["Evan", "Dan", "Sindre", "Ryan", "Kent", "TJ"];
+const memberNames = ["Andrej", "Yann", "Geoffrey", "Ilya", "Sam", "Demis"];
 
 export default function HallOfFameLoading() {
   return (
     <>
       <PageHeading
-        title={<>JavaScript Hall of Fame</>}
+        title={<>AI Hall of Fame</>}
         subtitle={
           <>
-            Loading the greatest developers, authors and speakers of the
-            JavaScript community...
+            Loading the greatest researchers, developers, and innovators of the
+            AI community...
             <br />
             {memberNames.join(", ")}... and many more!
           </>

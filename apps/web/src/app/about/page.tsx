@@ -18,25 +18,25 @@ export default function AboutPage() {
   const count = 2000; // TODO fetch the total number of projects
   return (
     <>
-      <PageHeading title="About Best of JS" />
+      <PageHeading title="About Best of AI" />
       <Card className="space-y-4 p-4 font-serif">
         <div>
           <h2 className="text-xl">Why {APP_DISPLAY_NAME}?</h2>
           <p className="mt-2">
-            Javascript, HTML and CSS are advancing faster than ever, we are
+            Artificial Intelligence and Machine Learning are advancing faster than ever, we are
             going full speed on innovation.
             <br />
-            Amazing open-source projects are released almost everyday.
+            Amazing open-source AI projects are released almost everyday.
           </p>
           <ul className="mt-2">
-            <li>How to stay up-to-date about the latest tendencies?</li>
+            <li>How to stay up-to-date about the latest AI trends?</li>
             <li>
-              How to check quickly the projects that really matter,{" "}
+              How to check quickly the AI projects that really matter,{" "}
               <strong>now</strong> and not 6 months ago?
             </li>
           </ul>
           <p className="mt-2">
-            {APP_DISPLAY_NAME} was created in 2015 to address these questions.
+            {APP_DISPLAY_NAME} was created to address these questions.
           </p>
         </div>
 
@@ -49,7 +49,7 @@ export default function AboutPage() {
           </p>
           <p className="mt-2">
             {APP_DISPLAY_NAME} takes &quot;snapshot&quot; of GitHub stars every
-            day, for a curated list of {count} projects, to detect the trends
+            day, for a curated list of {count} AI projects, to detect the trends
             over the last months.
           </p>
         </div>
@@ -57,8 +57,8 @@ export default function AboutPage() {
         <div>
           <h2 className="text-xl">How it works</h2>
           <p className="mt-2">
-            First, a list of projects related to the web platform and Node.js
-            (JavaScript, Typescript, but also HTML and CSS) is stored in our
+            First, a list of projects related to AI and machine learning
+            (LLMs, AI frameworks, vector databases, computer vision, NLP, and more) is stored in our
             database.
           </p>
           <p className="mt-2">

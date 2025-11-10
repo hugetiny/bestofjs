@@ -9,7 +9,7 @@ import {
 } from "@/config/site";
 
 const description =
-  "Some of the greatest developers, authors and speakers of the JavaScript community. Meet Evan, Dan, Sindre, TJ and friends!";
+  "Some of the greatest developers, researchers, and innovators of the AI community. Meet the pioneers shaping the future of artificial intelligence!";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -28,11 +28,11 @@ export default function HallOfFameLayout({ children }: PropsWithChildren) {
   return (
     <div className="space-y-6">
       <PageHeading
-        title={<>JavaScript Hall of Fame</>}
+        title={<>AI Hall of Fame</>}
         subtitle={
           <>
-            Here are some of the greatest developers, authors and speakers of
-            the JavaScript community.
+            Here are some of the greatest developers, researchers, and innovators of
+            the AI community.
             <br />
             <ExternalLink
               url={APP_REPO_URL}

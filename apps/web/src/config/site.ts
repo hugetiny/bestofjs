@@ -1,15 +1,15 @@
-export const APP_DISPLAY_NAME = "Best of JS";
-export const APP_DESCRIPTION = `Check out the most popular open-source projects and the latest trends about the web platform: React, Vue.js, Node.js, Deno, Bun... The best of JavaScript, TypeScript and friends!`;
-export const APP_CANONICAL_URL = "https://bestofjs.org";
-export const APP_REPO_FULL_NAME = "bestofjs/bestofjs";
+export const APP_DISPLAY_NAME = "Best of AI";
+export const APP_DESCRIPTION = `Discover the most popular open-source AI projects and the latest trends in artificial intelligence: LLMs, AI frameworks, vector databases, computer vision, NLP tools, and more. The best of AI and machine learning!`;
+export const APP_CANONICAL_URL = "https://bestofai.org";
+export const APP_REPO_FULL_NAME = "bestofai/bestofai";
 export const APP_REPO_URL = "https://github.com/" + APP_REPO_FULL_NAME;
 export const DISCORD_URL = "https://discord.com/invite/rdctdFX2qR";
-export const RISING_STARS_URL = "https://risingstars.js.org";
+export const RISING_STARS_URL = "https://risingstars.ai.org";
 export const SPONSOR_URL = `https://github.com/sponsors/michaelrambeau`;
-export const STATE_OF_JS_URL = `https://stateofjs.com`;
+export const STATE_OF_JS_URL = `https://stateofai.com`;
 export const APP_VERSION = process.env.NEXT_PUBLIC_VERSION || "0.0.0";
-export const ISSUE_TRACKER_URL = `https://github.com/michaelrambeau/bestofjs`;
-export const ADD_PROJECT_REQUEST_URL = `${ISSUE_TRACKER_URL}/issues/new?template=add-a-project-to-best-of-javascript.md`;
+export const ISSUE_TRACKER_URL = `https://github.com/bestofai/bestofai`;
+export const ADD_PROJECT_REQUEST_URL = `${ISSUE_TRACKER_URL}/issues/new?template=add-a-project-to-best-of-ai.md`;
 
 export interface NavItem {
   title: string;

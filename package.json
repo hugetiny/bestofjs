@@ -1,7 +1,7 @@
 {
-  "name": "bestofjs",
+  "name": "bestofai",
   "version": "1.0.0",
-  "description": "Best of JS monorepo",
+  "description": "Best of AI monorepo",
   "scripts": {
     "backup": "NODE_ENV=production bun run ./apps/backend/src/backup/make-backup.ts",
     "build": "turbo run build -F=!legacy",

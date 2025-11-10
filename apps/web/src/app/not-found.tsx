@@ -17,7 +17,7 @@ export default function NotFound() {
         <p>
           Return to{" "}
           <Link href="/" className="text-primary hover:underline">
-            Best of JS Home
+            Best of AI Home
           </Link>
         </p>
       </div>

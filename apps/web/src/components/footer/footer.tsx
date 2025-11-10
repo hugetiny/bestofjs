@@ -19,7 +19,7 @@ export const Footer = () => {
           <div>
             <Image
               src="/logo.png"
-              alt="Best of JS logo"
+              alt="Best of AI logo"
               width="100"
               height="56"
             />
@@ -37,7 +37,7 @@ export const Footer = () => {
                 Monthly Rankings
               </NextLink>
               <NextLink href="/hall-of-fame" className="hover:underline">
-                JavaScript Hall of Fame
+                AI Hall of Fame
               </NextLink>
               <NextLink href="/about" className="hover:underline">
                 About
@@ -72,17 +72,13 @@ export const Footer = () => {
         <div className="flex flex-col gap-4 py-8 font-serif">
           <div className="flex items-center justify-center">
             <p>
-              <i>{APP_DISPLAY_NAME}</i> is a project by{" "}
-              <ExternalLink url="https://michaelrambeau.com/">
-                Michael Rambeau
-              </ExternalLink>
-              , made in Osaka, Japan.
+              <i>{APP_DISPLAY_NAME}</i> - Tracking the best open-source AI and machine learning projects.
             </p>
           </div>
           <div className="flex items-center justify-center gap-1">
             <div>Powered by</div>
             <a
-              href="https://vercel.com?utm_source=bestofjs"
+              href="https://vercel.com?utm_source=bestofai"
               aria-label="Vercel"
             >
               <VercelLogo width={80} height={18.1} />
